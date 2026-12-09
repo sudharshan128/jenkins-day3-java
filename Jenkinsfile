@@ -3,7 +3,7 @@ pipeline {
 
     environment {
         APP_NAME = 'jenkins-day3-java'
-        DEPLOY_HOST = '172.31.41.188'
+        DEPLOY_HOST = '172.31.33.109'
         DEPLOY_USER = 'ubuntu'
         JAR_FILE = 'jenkins-day3-java-1.0.jar'
     }
@@ -39,7 +39,7 @@ pipeline {
 
         stage('Deploy to AWS EC2') {
             steps {
-                sshagent(credentials: ['ec2-deploy-key']) {
+                sshagent(credentials: ['ec2_application_server_key_2']) {
                     sh '''
                         mkdir -p ~/.ssh
                         chmod 700 ~/.ssh
