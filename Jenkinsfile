@@ -5,7 +5,7 @@ pipeline {
         APP_NAME = 'jenkins-day3-java'
         DEPLOY_HOST = '172.31.8.99'
         DEPLOY_USER = 'ubuntu'
-        JAR_FILE = 'jenkins-day3-java-1.0.jarr'
+        JAR_FILE = 'jenkins-day3-java-1.0.jar'
     }
 
     stages {
