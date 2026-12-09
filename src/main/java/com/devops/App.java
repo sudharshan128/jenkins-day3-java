@@ -7,13 +7,6 @@ public class App {
     }
 
     public static void main(String[] args) {
-
-        System.out.println("Welcome to DevOps Training");
-
-        System.out.println("Java Maven Build after test. ");
-
-        int result = add(10, 20);
-
-        System.out.println("Addition Result: " + result);
+        System.out.println("Java application deployed successfully!");
     }
 }
