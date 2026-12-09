@@ -39,7 +39,7 @@ pipeline {
 
         stage('Deploy to AWS EC2') {
             steps {
-                sshagent(credentials: ['ec2-deploy-key']) {
+                sshagent(credentials: ['jenkins-key-1']) {
                     sh '''
                         mkdir -p ~/.ssh
                         chmod 700 ~/.ssh
